@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@types/pg": "8.23.1",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "@apiloupe/importer": "workspace:*",
     "@apiloupe/node": "workspace:*",
     "express": "4.22.3",
